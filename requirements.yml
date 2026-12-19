@@ -2,4 +2,4 @@ src: cloudalchemy.grafana
 
 collections:
   - name: community.grafana
-    version: 2.3.0
+    version: 3.0.0
